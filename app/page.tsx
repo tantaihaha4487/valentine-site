@@ -41,6 +41,7 @@ export default function Home() {
         if (Date.now() < end) {
           requestAnimationFrame(frame);
         } else {
+          sessionStorage.setItem('isAuthenticated', 'true');
           router.push('/gallery');
         }
       };
